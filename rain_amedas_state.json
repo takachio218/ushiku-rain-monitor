@@ -1,18 +1,18 @@
 {
   "45291": {
-    "is_raining": false,
-    "level": 0,
-    "continuous": 0.0,
-    "rain10": 0.0,
-    "rain1h": 0.5,
-    "time": "2026/12/10 23:00"
+    "is_raining": true,
+    "level": 1,
+    "continuous": 1.0,
+    "rain10": 1.0,
+    "rain1h": 1.5,
+    "time": "2026/12/10 23:10"
   },
   "45212": {
     "is_raining": false,
     "level": 0,
     "continuous": 0.0,
     "rain10": 0.0,
-    "rain1h": 0.5,
-    "time": "2026/12/10 23:00"
+    "rain1h": 0.0,
+    "time": "2026/12/10 23:10"
   }
 }
